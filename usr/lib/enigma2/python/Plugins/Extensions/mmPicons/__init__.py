@@ -11,7 +11,7 @@ import sys
 
 __version__ = "1.8"
 PluginLanguageDomain = 'mmPicons'
-PluginLanguagePath = 'Extensions/mmPicons/res/locale'
+PluginLanguagePath = 'Extensions/mmPicons/locale'
 
 
 def trace_error():

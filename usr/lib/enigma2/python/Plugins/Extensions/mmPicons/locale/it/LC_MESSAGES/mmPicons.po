@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%s it has been cleaned"
-msgstr "%s è stato pulito"
+msgstr "%s è stato eliminato"
 
 msgid "... please wait"
 msgstr "... attendere prego"
@@ -30,34 +30,34 @@ msgid "Back"
 msgstr "Indietro"
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid "Cancel execution?"
 msgstr "Annullare l'esecuzione?"
 
 msgid "Choice"
-msgstr "Scelta"
+msgstr "Scegli"
 
 msgid "Choose Directory:"
-msgstr "Scegli Directory:"
+msgstr "Scegli Percorso:"
 
 msgid "Choose directory"
-msgstr "Scegli la directory"
+msgstr "Scegli Percorso"
 
 msgid "Config"
-msgstr "Configurazione"
+msgstr "Config"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
 
 msgid "Console"
-msgstr "Consolle"
+msgstr "Console"
 
 msgid "Device not detected!"
 msgstr "Dispositivo non rilevato!"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Vuoi installare l'aggiornamento (%s) adesso?"
+msgstr "Vuoi installare l'aggiornamento(%s) adesso?"
 
 msgid "Do you want to restart Enigma?"
 msgstr "Vuoi riavviare Enigma?"
@@ -75,19 +75,19 @@ msgid "Download in progress..."
 msgstr "Download in corso..."
 
 msgid "Erase %s... please wait"
-msgstr "Cancella %s... attendere per favore"
+msgstr "Cancello %s...attendi prego"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Hide/Show"
 msgstr "Nascondi/Mostra"
 
 msgid "Install"
-msgstr "Installare"
+msgstr "Installa"
 
 msgid "Install ..."
-msgstr "Installa..."
+msgstr "Installo ..."
 
 msgid "Loading data... Please wait"
 msgstr "Caricamento dati... Attendere prego"
@@ -96,46 +96,70 @@ msgid "Picons folder"
 msgstr "Cartella Picons"
 
 msgid "Please select ..."
-msgstr "Seleziona..."
+msgstr "Seleziona Prego ..."
 
 msgid "Press Ok to select the folder containing the picons files"
-msgstr "Premi Ok per selezionare la cartella contenente i file picons"
+msgstr "Premere Ok per selezionare la cartella contenente i file picons"
 
 msgid "Preview"
 msgstr "Anteprima"
 
 msgid "Really close without saving the settings?"
-msgstr "Chiudere davvero senza salvare le impostazioni?"
+msgstr "Uscire senza salvare le impostazioni?"
 
 msgid "Remove"
 msgstr "Rimuovere"
 
 msgid "Restart"
-msgstr "Ricomincia"
+msgstr "Riavvia"
 
 msgid "SELECT YOUR CHOICE"
-msgstr "SELEZIONA LA TUA SCELTA"
+msgstr "FAI LA TUA SCELTA"
 
 msgid "Save"
 msgstr "Salva"
 
 msgid "Select"
-msgstr "Selezionare"
+msgstr "Seleziona"
 
 msgid "Set the path to the Picons folder"
 msgstr "Imposta il percorso della cartella Picons"
 
 msgid "Successfully Picons Installed"
-msgstr "Picons installati correttamente"
+msgstr "Picons installati con successo"
 
 msgid "Successfully Skin Installed"
-msgstr "Skin installata correttamente"
+msgstr "Skin installata con successo"
 
 msgid "Successfully saved configuration"
 msgstr "Configurazione salvata correttamente"
 
 msgid "Try again later ..."
-msgstr "Riprova più tardi..."
+msgstr "Riprovare piÃ¹ tardi ..."
 
 msgid "Update Aborted!"
 msgstr "Aggiornamento interrotto!"
+
+msgid "Picons folder "
+msgstr "Percorso Picons "
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress info_long or yellow_long button to start force updating."
+msgstr "È disponibile la nuova versione %s\n\nRegistro delle modifiche: %s\n\nPremere info_long o yellow_long pulsante per avviare l'aggiornamento forzato."
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nDo you want to install it now?"
+msgstr "È disponibile la nuova versione %s. \n\nRegistro delle modifiche: %s \n\nVuoi installarla ora?"
+
+msgid "Do you want to remove all picons in folder?\n%s\nIt could take a few minutes, wait .."
+msgstr "Vuoi rimuovere tutti i picons nella cartella?\n%s\nPotrebbero volerci alcuni minuti, aspetta .."
+
+msgid "Do you want to install?\nIt could take a few minutes, wait .."
+msgstr "Vuoi installare? \nPotrebbero volerci alcuni minuti, aspetta .."
+
+msgid "Picons Not Installed ..."
+msgstr "Picons Non Installat ..."
+
+msgid "Xstreamity Player not installed"
+msgstr "Xstreamity Player non installato"
+
+msgid "Config Panel Addon\nYour current IP is %s"
+msgstr "Config Panel Addon\nIl tuo IP attuale è %s"

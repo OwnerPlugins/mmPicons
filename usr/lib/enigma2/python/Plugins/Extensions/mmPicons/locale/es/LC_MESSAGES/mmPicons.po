@@ -78,7 +78,7 @@ msgid "Erase %s... please wait"
 msgstr "Borrar %s... por favor espera"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Hide/Show"
 msgstr "Ocultar/Mostrar"
@@ -111,13 +111,13 @@ msgid "Remove"
 msgstr "Eliminar"
 
 msgid "Restart"
-msgstr "Reanudar"
+msgstr "Reiniciar"
 
 msgid "SELECT YOUR CHOICE"
 msgstr "SELECCIONA TU ELECCIÓN"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Select"
 msgstr "Seleccionar"

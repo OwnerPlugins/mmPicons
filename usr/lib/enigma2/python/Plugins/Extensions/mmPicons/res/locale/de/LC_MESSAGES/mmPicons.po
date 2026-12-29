@@ -30,7 +30,7 @@ msgstr "Entfernen"
 
 #: plugin.py:302
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 #: plugin.py:303 plugin.py:485 plugin.py:690 plugin.py:837
 msgid "Preview"

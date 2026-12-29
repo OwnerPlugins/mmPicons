@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "%s it has been cleaned"
-msgstr "%с је очишћено"
+msgstr "%s је очишћено"
 
 msgid "... please wait"
 msgstr "... молим сачекајте"
@@ -57,7 +57,7 @@ msgid "Device not detected!"
 msgstr "Уређај није откривен!"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Да ли желите да инсталирате ажурирање ( %с ) сада?"
+msgstr "Да ли желите да инсталирате ажурирање ( %s ) сада?"
 
 msgid "Do you want to restart Enigma?"
 msgstr "Да ли желите да поново покренете Енигму?"
@@ -75,7 +75,7 @@ msgid "Download in progress..."
 msgstr "Преузимање у току..."
 
 msgid "Erase %s... please wait"
-msgstr "Обришите %с... сачекајте"
+msgstr "Обришите %s... сачекајте"
 
 msgid "Exit"
 msgstr "Изађи"

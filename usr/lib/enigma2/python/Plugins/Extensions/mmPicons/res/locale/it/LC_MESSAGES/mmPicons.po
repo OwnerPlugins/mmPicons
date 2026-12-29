@@ -1,17 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: \n"
-"POT-Creation-Date: 2024-07-24 22:51+0200\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: it\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=iso-8859-1\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.4.4\n"
-"X-Poedit-Basepath: ../../../..\n"
-"X-Poedit-SearchPath-0: .\n"
+msgstr "Project-Id-Version: \nPOT-Creation-Date: 2024-07-24 22:51+0200\nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: it\nX-Generator: Poedit 3.4.4\nX-Poedit-Basepath: ../../../..\nX-Poedit-SearchPath-0: .\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 #: Console.py:63
 msgid "Cancel"
@@ -41,7 +29,7 @@ msgstr ""
 
 #: Console.py:126 plugin.py:215
 msgid "Exit"
-msgstr "Uscire"
+msgstr "Esci"
 
 #: Console.py:141
 msgid "Cancel execution?"
@@ -65,7 +53,7 @@ msgstr "Anteprima"
 
 #: plugin.py:218
 msgid "Restart"
-msgstr "Riavviare"
+msgstr "Riavvia"
 
 #: plugin.py:281
 #, python-format
@@ -76,7 +64,7 @@ msgid ""
 "\n"
 "Press info_long or yellow_long button to start force updating."
 msgstr ""
-"» disponibile la nuova versione %s\n"
+"√à disponibile la nuova versione %s\n"
 "\n"
 "Registro delle modifiche: %s\n"
 "\n"
@@ -91,7 +79,7 @@ msgid ""
 "\n"
 "Do you want to install it now?"
 msgstr ""
-"» disponibile la nuova versione %s. \n"
+"√à disponibile la nuova versione %s. \n"
 "\n"
 "Registro delle modifiche: %s \n"
 "\n"
@@ -99,7 +87,7 @@ msgstr ""
 
 #: plugin.py:288
 msgid "Congrats! You already have the latest version..."
-msgstr "Congratulazioni! Hai gi‡ l'ultima versione..."
+msgstr "Congratulazioni! Hai gi√† l'ultima versione..."
 
 #: plugin.py:298
 #, python-format
@@ -137,7 +125,7 @@ msgstr "Cancello %s...attendi prego"
 #: plugin.py:390
 #, python-format
 msgid "%s it has been cleaned"
-msgstr "%s Ë stato eliminato"
+msgstr "%s √® stato eliminato"
 
 #: plugin.py:391 plugin.py:541 plugin.py:596 plugin.py:748 plugin.py:929
 #: plugin.py:1022
@@ -154,7 +142,7 @@ msgstr "Installa"
 
 #: plugin.py:514 plugin.py:726
 msgid "Try again later ..."
-msgstr "Riprovare pi√π tardi ..."
+msgstr "Riprovare pi√É¬π tardi ..."
 
 #: plugin.py:554 plugin.py:941
 msgid ""
@@ -231,7 +219,7 @@ msgid ""
 "Your current IP is %s"
 msgstr ""
 "Config Panel Addon\n"
-"Il tuo IP attuale Ë %s"
+"Il tuo IP attuale √® %s"
 
 #: plugin.py:1128
 msgid "Set the path to the Picons folder"
@@ -265,7 +253,7 @@ msgstr "Uscire senza salvare le impostazioni?"
 #~ msgstr "E' richiesto il riavvio Enigma. Vuoi continuare?"
 
 #~ msgid "Stream already added to bouquet"
-#~ msgstr "Stream gi‡ aggiunto al bouquet"
+#~ msgstr "Stream gi√† aggiunto al bouquet"
 
 #~ msgid "Adding to bouquet failed"
 #~ msgstr "Aggiunta al bouquet non riuscita"

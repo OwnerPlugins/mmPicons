@@ -27,7 +27,7 @@ msgid ":P  COMING SOON!!!"
 msgstr ":P BIENTÔT !!!"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Cancel"
 msgstr "Annuler"
@@ -78,7 +78,7 @@ msgid "Erase %s... please wait"
 msgstr "Effacer %s... veuillez patienter"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Hide/Show"
 msgstr "Masquer/Afficher"
@@ -111,13 +111,13 @@ msgid "Remove"
 msgstr "Retirer"
 
 msgid "Restart"
-msgstr "Redémarrage"
+msgstr "Redémarrer"
 
 msgid "SELECT YOUR CHOICE"
 msgstr "SÉLECTIONNEZ VOTRE CHOIX"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Select"
 msgstr "Sélectionner"

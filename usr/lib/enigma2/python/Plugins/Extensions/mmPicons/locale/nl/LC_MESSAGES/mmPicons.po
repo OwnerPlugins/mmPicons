@@ -27,7 +27,7 @@ msgid ":P  COMING SOON!!!"
 msgstr ":P BINNENKORT!!!"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -51,7 +51,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Gefeliciteerd! Je beschikt al over de nieuwste versie..."
 
 msgid "Console"
-msgstr "Troosten"
+msgstr "Console"
 
 msgid "Device not detected!"
 msgstr "Apparaat niet gedetecteerd!"
@@ -78,7 +78,7 @@ msgid "Erase %s... please wait"
 msgstr "Wis %s... even geduld a.u.b"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Hide/Show"
 msgstr "Verbergen/Tonen"
@@ -117,7 +117,7 @@ msgid "SELECT YOUR CHOICE"
 msgstr "SELECTEER UW KEUZE"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Select"
 msgstr "Selecteer"

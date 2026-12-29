@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%s it has been cleaned"
-msgstr "% s تازىلاندى"
+msgstr "%s تازىلاندى"
 
 msgid "... please wait"
 msgstr "... ساقلاپ تۇرۇڭ"
@@ -56,7 +56,7 @@ msgid "Device not detected!"
 msgstr "ئۈسكۈنى بايقالمىدى!"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Do you want to restart Enigma?"
 msgstr "Enigma نى قايتا قوزغىتىشنى خالامسىز؟"
@@ -74,7 +74,7 @@ msgid "Download in progress..."
 msgstr "چۈشۈرۈش باسقۇچىدا ..."
 
 msgid "Erase %s... please wait"
-msgstr "% S نى ئۆچۈرۈڭ ... ساقلاپ تۇرۇڭ"
+msgstr "%s نى ئۆچۈرۈڭ ... ساقلاپ تۇرۇڭ"
 
 msgid "Exit"
 msgstr "چىقىش"

@@ -27,7 +27,7 @@ msgid ":P  COMING SOON!!!"
 msgstr ":P JUŻ WKRÓTCE!!!"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Cancel"
 msgstr "Anulować"
@@ -78,7 +78,7 @@ msgid "Erase %s... please wait"
 msgstr "Usuń %s... proszę czekać"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Hide/Show"
 msgstr "Ukryj/pokaż"
@@ -117,7 +117,7 @@ msgid "SELECT YOUR CHOICE"
 msgstr "WYBIERZ SWÓJ WYBÓR"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Select"
 msgstr "Wybierać"
