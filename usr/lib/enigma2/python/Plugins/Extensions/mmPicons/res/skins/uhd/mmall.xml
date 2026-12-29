@@ -8,7 +8,7 @@
 	<widget name="pth" position="292,1160" size="1296,66" font="Regular;40" halign="left" foregroundColor="#808080" backgroundColor="#000000" transparent="1" zPosition="5" />
 	<eLabel position="1826,52" size="720,426" backgroundColor="#30000000" zPosition="1" />
 	<widget name="poster" position="1852,80" size="666,374" scale="stretch" backgroundColor="#30000000" transparent="1" borderWidth="4" borderColor="#00ffffff" alphatest="blend" zPosition="4" />
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/main22.png" position="0,0" size="2560,1440" scale="stretch" zPosition="1" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/main22_2560x1440.png" position="0,0" size="2560,1440" scale="stretch" zPosition="1" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/tvs.png" position="292,32" size="106,80" scale="stretch" alphatest="blend" zPosition="5" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/sep.png" position="290,146" size="1350,10" zPosition="5" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/sep.png" position="290,1246" size="1350,10" zPosition="5" />

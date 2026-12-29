@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.6'
-changelog='\nFix Download'
+version='1.7'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/mmPicons-install
 FILEPATH=/tmp/mmPicons-main.tar.gz
