@@ -1,6 +1,6 @@
 <h1 align="center">🎨 mmPicons Addon</h1>
 
-[![Version](https://img.shields.io/badge/Version-1.7-blue.svg)](https://github.com/Belfagor2005/mmPicons)
+[![Version](https://img.shields.io/badge/Version-1.8-blue.svg)](https://github.com/Belfagor2005/mmPicons)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python](https://img.shields.io/badge/Python-3.x-yellow.svg)](https://python.org)
 [![Python package](https://github.com/Belfagor2005/mmPicons/actions/workflows/pylint.yml/badge.svg)](https://github.com/Belfagor2005/mmPicons/actions/workflows/pylint.yml)

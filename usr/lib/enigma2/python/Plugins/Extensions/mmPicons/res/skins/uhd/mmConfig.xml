@@ -1,12 +1,12 @@
 <!-- Skin mmConfig 09/01/2022 -->
 <screen name="mmConfig" position="0,0" size="2560,1440" title="..::mMark Picons Manager::.." backgroundColor="transparent" flags="wfNoBorder">
 	<widget name="info" position="290,172" size="1368,120" font="Regular;40" halign="center" valign="center" foregroundColor="yellow" backgroundColor="#202020" transparent="0" zPosition="5" />
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/main22_2560x1440.png" position="0,0" size="2560,1440" scale="stretch" zPosition="1" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/main22.png" position="0,0" size="2560,1440" scale="stretch" zPosition="1" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/tvs.png" position="292,32" size="106,80" scale="stretch" alphatest="blend" zPosition="5" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/sep.png" position="290,146" size="1350,10" zPosition="5" />
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/sep.png" position="290,1246" size="1350,10" zPosition="5" />
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/PayPal_310x148.png" position="780,1256" size="310,148" scale="stretch" zPosition="2" alphatest="blend" />
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/qr-code_450x450.png" position="1180,786" size="450,450" scale="stretch" zPosition="2" alphatest="off" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/PayPal.png" position="780,1256" size="310,148" scale="stretch" zPosition="2" alphatest="blend" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/mmPicons/res/pics/qr-code.png" position="1180,786" size="450,450" scale="stretch" zPosition="2" alphatest="off" />
 	<widget name="paypal" position="290,808" size="864,430" font="Regular;48" halign="center" foregroundColor="#ffffff" backgroundColor="#101010" transparent="1" zPosition="2" />
 	<!-- Menu List -->
 	<widget name="config" position="290,300" size="1342,462" font="Regular;44" itemHeight="100" scrollbarMode="showOnDemand" transparent="1" zPosition="5" foregroundColor="#00a0a0a0" foregroundColorSelected="#ffffff" backgroundColor="#20000000" backgroundColorSelected="#0b2049" />
